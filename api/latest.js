@@ -24,8 +24,8 @@ const fromPage = async () => {
 module.exports = async (req, res) => {
   try {
     const out = await fromApi().catch(e => { console.warn(e.message); return fromPage(); });
-    // Kept for two minutes; after that the next visitor sets off a fresh look.
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=120, stale-while-revalidate=600');
+    // Kept for two minutes, then for one more while a fresh look is under way. "Nothing yet" is only kept for a moment.
+    res.setHeader('Cache-Control', `public, max-age=0, s-maxage=${out.version ? 120 : 10}, stale-while-revalidate=60`);
     res.status(200).json(out);
   } catch (e) {
     console.error(e.message);
