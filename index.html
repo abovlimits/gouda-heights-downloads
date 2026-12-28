@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gouda Heights</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A very small hamster, a very large cheese wheel and an open world in between.">
+<meta property="og:title" content="Gouda Heights">
+<meta property="og:description" content="A very small hamster, a very large cheese wheel and an open world in between.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://gouda-heights.vercel.app/img/hero.webp">
+<link rel="icon" href="img/wheel.webp">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#story">Skip to the story</a>
+
+<header>
+  <a class="brand" href="#top"><img id="roll" src="img/wheel.webp" alt="" width="40" height="40">Gouda Heights</a>
+  <details id="menu">
+    <summary>Menu</summary>
+    <nav aria-label="Main">
+      <a href="#story">Story</a><a href="#ride">Wheel</a><a href="#lands">Lands</a><a href="#bosses">Bosses</a><a href="#weapons">Weapons</a><a href="#village">Village</a><a href="#questions">Questions</a><a class="get" href="#download">Download</a>
+    </nav>
+  </details>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img class="view" src="img/hero.webp" width="1920" height="1500" alt="A small orange hamster in a red and white scarf stands on a cheese wheel in a green meadow, in front of a mushroom house with a pink roof.">
+  <h1><img src="img/logo.webp" width="1100" height="533" alt="Gouda Heights"></h1>
+  <div class="card">
+    <p class="lead">A very small hamster, a very large cheese wheel and an open world in between.</p>
+    <p class="go"><a class="btn" href="#download">Get the free demo</a><a class="btn plain" href="#ride">Take the wheel for a spin</a></p>
+    <p class="small"><span data-version></span>Free demo for Windows. The full game is on its way to Steam.</p>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="in">
+    <h2>Six thieves took the cheese. One hamster went after them.</h2>
+    <div class="book">
+      <figure><img loading="lazy" src="img/tale-1.webp" width="1280" height="720" alt="Hamsters in party hats around a cheese wheel as tall as a house."><figcaption>In the middle of Nutmeg Village stood the Great Cheese Wheel. It never ran out, and nobody ever went hungry.</figcaption></figure>
+      <figure><img loading="lazy" src="img/tale-2.webp" width="1280" height="720" alt="At night, a cat, an owl, a bee, a rat, a robot and a lava monster stand in front of the wheel."><figcaption>Then, one night, six hungry thieves came out of the dark.</figcaption></figure>
+      <figure><img loading="lazy" src="img/tale-3.webp" width="1280" height="720" alt="Six glowing wedges fly from the village in all directions."><figcaption>They broke the wheel into six wedges and carried them to the far corners of the land.</figcaption></figure>
+      <figure><img loading="lazy" src="img/tale-4.webp" width="1280" height="720" alt="The hamster on its wheel, with villagers waving goodbye."><figcaption>The village needed someone big and brave. It got someone small and very, very hungry.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ride" id="ride">
+  <div class="in head">
+    <h2>Your cheese is your vehicle</h2>
+    <p>Roll, jump, flip and grind along fences, on land and across the sea. The longer you hold jump, the higher you go. Try it here.</p>
+  </div>
+  <div class="toy" id="toy" tabindex="0" role="application" aria-label="Small game. Space or tap to jump, hold for a higher jump, Escape to stop.">
+    <canvas id="run"></canvas>
+    <p class="score" id="score" hidden><img src="img/ui-seed.webp" alt="Seeds" width="30" height="30"><b id="seeds">0</b></p>
+    <button class="btn" id="start" type="button">Start rolling</button>
+    <p class="hint" id="hint">Space or tap to jump. Hold it to jump higher.</p>
+  </div>
+  <div class="meadow"><div class="in wheels">
+    <figure><img loading="lazy" src="img/cheese-sail.webp" width="256" height="256" alt=""><figcaption><h3>Sailing Emmental</h3>The wind does the work. Faster on water than on land, and it glides while you hold jump.</figcaption></figure>
+    <figure><img loading="lazy" src="img/cheese-spring.webp" width="256" height="256" alt=""><figcaption><h3>Springy Halloumi</h3>Slam it into the ground and it throws you sky high. Tricks score more.</figcaption></figure>
+    <figure><img loading="lazy" src="img/cheese-cannon.webp" width="256" height="256" alt=""><figcaption><h3>Pepper Jack Cannon</h3>Two barrels of exploding cheese instead of seeds.</figcaption></figure>
+  </div></div>
+</section>
+
+<section class="lands" id="lands">
+  <div class="in head row">
+    <h2>Eight lands and a village to come home to</h2>
+    <p class="arrows"><button type="button" id="prev" aria-label="Previous land"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button><button type="button" id="next" aria-label="Next land"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button></p>
+  </div>
+  <div class="film" id="film" tabindex="0" role="region" aria-label="Pictures of the lands">
+    <figure data-c="#bfe39a"><img src="img/land-0.webp" width="1440" height="810" alt="The hamster on its wheel by a pink mushroom house."><figcaption><h3>Nutmeg Village</h3>Home. Mushroom houses, a windmill, and a square where a very large cheese used to stand.</figcaption></figure>
+    <figure data-c="#ffc9da"><img src="img/land-1.webp" width="1440" height="810" alt="Pink blossom trees and red toadstools."><figcaption><h3>Purrington Gardens</h3>Blossom, toadstools and three lost jingle bells. No cat can ignore a jingling bell.</figcaption></figure>
+    <figure data-c="#ffbb70"><img loading="lazy" src="img/land-2.webp" width="1440" height="810" alt="Orange trees in golden grass."><figcaption><h3>Amber Forest</h3>Always autumn. Four torn exam pages blew in here, and the professor wants them back.</figcaption></figure>
+    <figure data-c="#ffdc74"><img loading="lazy" src="img/land-3.webp" width="1440" height="810" alt="Yellow fields and pink trees in evening light."><figcaption><h3>Honeycomb Fields</h3>Mind your feet, it is honey all the way down. The guard bees sting anyone who looks at it.</figcaption></figure>
+    <figure data-c="#b9cbc6"><img loading="lazy" src="img/land-4.webp" width="1440" height="810" alt="A clock tower, brass gears and fir trees."><figcaption><h3>Clockwork Yard</h3>Sprocket built a robot to sweep the floor. The floor. Now he says he is a king.</figcaption></figure>
+    <figure data-c="#f3ac90"><img loading="lazy" src="img/land-5.webp" width="1440" height="810" alt="A dark volcano with glowing rocks."><figcaption><h3>Fondue Mountain</h3>It has been bubbling for a thousand years, and the wild chilies keep the fire going.</figcaption></figure>
+    <figure data-c="#d5bdf5"><img loading="lazy" src="img/land-6.webp" width="1440" height="810" alt="Purple dust and glowing blue crystals."><figcaption><h3>Moonfall Crater</h3>Home of a rat who ate his whole moon, all the way down to the crust.</figcaption></figure>
+    <figure data-c="#a5dccb"><img loading="lazy" src="img/land-7.webp" width="1440" height="810" alt="Giant blue mushrooms on green hills."><figcaption><h3>Blue Vein Isle</h3>Across the sea. Four braziers kept something asleep here, until they went out.</figcaption></figure>
+    <figure data-c="#f8cbe6"><img loading="lazy" src="img/land-8.webp" width="1440" height="810" alt="Snow, ice cream trees and a fridge as big as a house."><figcaption><h3>Sundae Isle</h3>The sweetest place in the sea. Then somebody left the Great Freezer open.</figcaption></figure>
+  </div>
+</section>
+
+<section class="bosses" id="bosses">
+  <div class="in">
+    <div class="head"><h2>Twelve bosses would like a word</h2>
+    <p>Each one fights in its own way. When it is over, you decide what becomes of them.</p></div>
+    <div class="wall">
+      <figure class="wide"><img loading="lazy" src="img/boss-0.webp" alt="A grey cat with a top hat and a monocle."><figcaption><h3>Baron Whiskers</h3>Who dares jingle at the Baron?</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss-1.webp" alt="An owl with a scholar's cap and round glasses."><figcaption><h3>Professor Hoot</h3>Class is in session.</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss-2.webp" alt="A bee with a crown and a furious look."><figcaption><h3>Queen Buzzabelle</h3>You are standing on her honey.</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss-3.webp" alt="A round robot vacuum with a crown and red eyes."><figcaption><h3>King Suctionus</h3>Now cleaning: you.</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss-4.webp" alt="A giant made of glowing melted cheese and rock."><figcaption><h3>Old Man Fondue</h3>He has been simmering for a thousand years.</figcaption></figure>
+      <figure class="wide"><img loading="lazy" src="img/boss-5.webp" alt="A purple rat with a crown and a glowing staff."><figcaption><h3>Emperor Lunarat</h3>All cheese under the moon belongs to him.</figcaption></figure>
+      <figure class="wide"><img loading="lazy" src="img/boss-6.webp" alt="A huge blue ball of mould with glowing mushrooms on its head."><figcaption><h3>Mother Mould</h3>Everything returns to the mould.</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss-7.webp" alt="A pink ice cream dragon with a cherry on top."><figcaption><h3>Sorbetta the Frost Wyrm</h3>Dessert is served.</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss-8.webp" alt="A white hamster with a blue mask and a long rapier."><figcaption><h3>Rook the Masked Hamster</h3>Nobody passes. Nobody ever has.</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss-9.webp" alt="A big rat with a crown and a red cape in front of a throne."><figcaption><h3>Ratticus, King of Thieves</h3>Everything here was stolen. Even the chair.</figcaption></figure>
+      <figure class="wide"><img loading="lazy" src="img/boss-10.webp" alt="A red crab with a pirate hat, under water."><figcaption><h3>Captain Pinch</h3>Mind your toes, landlubber.</figcaption></figure>
+      <figure><img loading="lazy" src="img/boss-11.webp" alt="A fluffy storm ram with golden horns on a cloud."><figcaption><h3>Cumulus the Storm Ram</h3>You are walking on my weather.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="weapons" id="weapons">
+  <div class="in">
+    <div class="head"><h2>Armed from the kitchen drawer</h2>
+    <p>Forge your favourites up and set them with gems of fire, frost and storm.</p></div>
+    <ul class="rack">
+      <li><img loading="lazy" src="img/arm-pick.webp" width="256" height="256" alt=""><h3>Toothpick Sword</h3>Your first sword. Quick, honest and only a little bit used.</li>
+      <li><img loading="lazy" src="img/arm-butter.webp" width="256" height="256" alt=""><h3>Butter Knife</h3>A longsword for the discerning hamster.</li>
+      <li><img loading="lazy" src="img/arm-fork.webp" width="256" height="256" alt=""><h3>Fork Trident</h3>Stabs far ahead and goes straight through shields.</li>
+      <li><img loading="lazy" src="img/arm-walnut.webp" width="256" height="256" alt=""><h3>Walnut Hammer</h3>Slow, enormous and very convincing.</li>
+      <li><img loading="lazy" src="img/arm-needles.webp" width="256" height="256" alt=""><h3>Twin Needles</h3>So fast that they hum.</li>
+      <li><img loading="lazy" src="img/arm-match.webp" width="256" height="256" alt=""><h3>Matchstick Blade</h3>Sets things on fire. Please do not run with it.</li>
+      <li><img loading="lazy" src="img/arm-candy.webp" width="256" height="256" alt=""><h3>Candy Cane Scythe</h3>Shakes seeds out of whatever it hits.</li>
+      <li><img loading="lazy" src="img/arm-cap.webp" width="256" height="256" alt=""><h3>Bottle Cap</h3>Throw it and it comes back.</li>
+      <li><img loading="lazy" src="img/arm-icicle.webp" width="256" height="256" alt=""><h3>Frostbite</h3>Never melts. The third cut freezes it solid.</li>
+      <li><img loading="lazy" src="img/arm-rapier.webp" width="256" height="256" alt=""><h3>Rook’s Rapier</h3>For duels. Parry with it and the next hit is devastating.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="places" id="places">
+  <div class="in">
+    <div class="head"><h2>Places nobody told you about</h2>
+    <p>Some doors you have to find for yourself. There are singing caves out there, too.</p></div>
+    <div class="mix">
+      <figure><img loading="lazy" src="img/place-kitchen.webp" width="1440" height="810" alt="The tiny hamster on a tiled kitchen floor. Chairs tower above it and a giant orange cat sleeps on the left."><figcaption><h3>The giant kitchen</h3>Everything in it is enormous, including the cat. It is asleep. Keep it that way.</figcaption></figure>
+      <figure><img loading="lazy" src="img/place-clouds.webp" width="1440" height="810" alt="Floating cloud islands joined by rainbows."><figcaption><h3>Islands in the clouds</h3>Long jumps, rainbows and one bad-tempered ram.</figcaption></figure>
+      <figure><img loading="lazy" src="img/place-garden.webp" width="1440" height="810" alt="The hamster in an air bubble between coral and a stone arch under water."><figcaption><h3>The sunken garden</h3>Bring your own bubble.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="village" id="village">
+  <img class="view" loading="lazy" src="img/market.webp" width="1440" height="810" alt="The night market: lantern light, striped stalls and a hamster merchant who says: Fell off the moon this morning.">
+  <div class="side">
+    <h2>In the evening, roll home</h2>
+    <p>There is a village to build up, a night market with odd goods, and nobody minds if you only came to fish.</p>
+    <ul>
+      <li><img loading="lazy" src="img/fish-koi.webp" width="256" height="256" alt=""><div><h3>Fishing</h3>Fourteen kinds, for the pot or for the tank.</div></li>
+      <li><img loading="lazy" src="img/food-honey.webp" width="256" height="256" alt=""><div><h3>Cooking</h3>Berry Tart, Blazing Curry, Lucky Chowder.</div></li>
+      <li><img loading="lazy" src="img/home-sofa.webp" width="256" height="256" alt=""><div><h3>A burrow of your own</h3>Walls, floors, sofas and boss trophies.</div></li>
+      <li><img loading="lazy" src="img/pet-nugget.webp" width="256" height="256" alt=""><div><h3>Companions</h3>Nugget the chick runs off to collect seeds for you.</div></li>
+      <li><img loading="lazy" src="img/cheese-gouda.webp" width="256" height="256" alt=""><div><h3>Games</h3>Bowling, football, races and snowball fights.</div></li>
+      <li><img loading="lazy" src="img/hat-wizard.webp" width="256" height="256" alt=""><div><h3>Hats</h3>Twenty-two of them. All of them suit you.</div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="download" id="download">
+  <div class="in two">
+    <div>
+      <h2>Play the first land for free</h2>
+      <p class="say">The demo holds Nutmeg Village and Purrington Gardens, all the way to Baron Whiskers. Your adventure comes along to the full game.</p>
+      <p class="go"><a class="btn big" id="get" href="https://github.com/abovlimits/gouda-heights-downloads/releases/latest">Download for Windows</a></p>
+      <p class="small" id="facts">For Windows 10 and newer, 64 bit.</p>
+      <p class="small">Windows does not know this small game yet and may warn you. Choose More info, then Run anyway.</p>
+    </div>
+    <div class="fresh" id="fresh" hidden>
+      <h3 id="freshv"></h3>
+      <ul id="freshl"></ul>
+      <p class="small">Already have the game? Close it and run the new setup. Your adventures stay as they are.</p>
+    </div>
+  </div>
+</section>
+
+<section class="questions" id="questions">
+  <div class="in two">
+    <div>
+      <h2>Made so that anyone can roll along</h2>
+      <ul class="ease">
+        <li><b>Aim help</b> for when the bees will not hold still</li>
+        <li><b>Big text</b> that you can read from the sofa</li>
+        <li><b>Calm mode</b> with less shaking and flashing</li>
+        <li><b>Colours</b> that work for colour-blind players</li>
+        <li><b>Your keys</b>, because every one of them can be changed</li>
+      </ul>
+    </div>
+    <div class="ask">
+      <details open><summary>When can I play it?</summary><p>The free demo is <a href="#download">ready to download</a>. The full game is being prepared for Steam and has no release date yet.</p></details>
+      <details><summary>Which computer do I need?</summary><p>Windows 10 or newer with 64 bit, 8 GB of memory and 1 GB of free space. It has been tried with built-in Intel graphics and a small NVIDIA card so far, so these numbers may still change.</p></details>
+      <details><summary>How do I get updates?</summary><p>The game tells you on its title screen when a newer version is out. You can switch that off in Settings.</p></details>
+      <details><summary>Is there a Linux version?</summary><p>Not yet. Windows comes first, Linux is planned for later.</p></details>
+      <details><summary>Can I use a controller?</summary><p>Yes. Keyboard and mouse work too, and you can swap at any time.</p></details>
+      <details><summary>Which languages does it speak?</summary><p>English, German, French and Spanish. The hamster speaks only Squeak.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="dusk">
+  <img class="view" loading="lazy" src="img/night.webp" width="1920" height="1500" alt="The hamster on its wheel at night. Stars above the village and light in the windows.">
+  <blockquote><p>You are small, but you are quick. And you will not have to walk.</p><cite>Grandma Nutmeg</cite></blockquote>
+  </div>
+  <div class="foot">
+    <a class="brand" href="#top"><img src="img/wheel.webp" alt="" width="40" height="40">Gouda Heights</a>
+    <nav aria-label="Footer"><a href="#story">Story</a><a href="#ride">Wheel</a><a href="#lands">Lands</a><a href="#bosses">Bosses</a><a href="#weapons">Weapons</a><a href="#places">Hidden places</a><a href="#village">Village</a><a href="#questions">Questions</a><a href="#download">Download</a></nav>
+    <p class="small">All pictures come from the game. Lettering: Lilita One and Fredoka.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
