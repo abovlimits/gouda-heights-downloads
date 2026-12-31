@@ -7,7 +7,7 @@ The website of [Gouda Heights](https://gouda-heights.vercel.app) and every relea
 1. Open [a new release](https://github.com/abovlimits/gouda-heights-downloads/releases/new).
 2. Tag: the new version with a `v` in front, for example `v1.1.0`. It has to be higher than the one before.
 3. Description: what is new, one line each, starting with `- `. The website and the popup in the game show these lines.
-4. Attach the setup file (`GoudaHeightsDemo-Setup-1.1.0.exe`) and press **Publish release**.
+4. Attach the setup file (`GoudaHeights-Setup-1.2.0.exe`) and press **Publish release**.
 
 A few minutes later the website offers the new version, and every older copy of the game shows a popup at its next start.
 Drafts and pre-releases stay invisible.
